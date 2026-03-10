@@ -1,0 +1,31 @@
+/* src/components/SkeletonRows.module.css */
+
+.row td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.bone {
+  display: block;
+  height: 14px;
+  border-radius: 6px;
+  background: linear-gradient(
+    90deg,
+    var(--bg-elevated) 25%,
+    var(--border-light) 50%,
+    var(--bg-elevated) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+.narrow  { width: 80px; }
+.medium  { width: 140px; }
+.wide    { width: 200px; }
+.tiny    { width: 40px; }
+.btn     { width: 64px; height: 28px; border-radius: var(--radius-sm); }
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
